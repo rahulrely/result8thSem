@@ -6,7 +6,7 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN")
 CHAT_ID = os.environ.get("CHAT_ID")
 
 URL = "https://result2024.agrauniv.online/"
-TARGET = "B.E. (COMPUTER SCIENCE ENGINEERING) - VII SEMESTER"
+TARGET = "B.E. (COMPUTER SCIENCE ENGINEERING) - VIII SEMESTER"
 
 # Mimic a real browser to avoid being blocked by the server
 HEADERS = {
